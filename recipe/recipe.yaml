@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: crossenv
-  version: "1.6.2"
+  version: "1.6.3"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/crossenv-${{ version }}.tar.gz
-  sha256: df83f28fd04a3ae17b85a4a7c8fdc44e4cf6b0d898bf47312864f3e429c7f640
+  sha256: 2bdd2a811053f10ff130f4e5737eb1b72163ecd49bcce143a6d6cb8c4e8ec1cf
   patches:
     # cross-python deletes <venv>/cross, which 1.6.x points sys.executable at;
     # specific to the conda-forge cross-python layout
